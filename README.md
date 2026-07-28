@@ -17,4 +17,5 @@ https://github.com/dylanaraps/neofetch
 
 showcase 
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac70554d-ae3b-4c21-9135-749d36380043" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6742a2b3-315d-4176-a8db-41492e03eded" />
+
