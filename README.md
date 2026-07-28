@@ -14,3 +14,7 @@ They are used here with attribution.
 
 Original Neofetch project:
 https://github.com/dylanaraps/neofetch
+
+showcase 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac70554d-ae3b-4c21-9135-749d36380043" />
